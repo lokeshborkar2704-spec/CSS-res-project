@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://kit.fontawesome.com/ee5f505477.js" crossorigin="anonymous"></script>
+   
+</head>
+<body>
+    <style>
+        *{  margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+        
+        @media(min-width:375px){
+            .d1{
+            width: 100%;
+            
+           /* background-image: linear-gradient(rgb(248, 244, 244),rgb(255, 250, 250),rgb(244, 233, 233));*/
+            background-image: url(Assest/Collect/w2.jpg);
+            background-size:cover;
+            flex-direction: column;
+            display: flex;
+            
+        }
+          .v-nav{
+           
+            text-decoration: none;
+            padding: 4px;
+            width: 100%;
+            position:relative;
+            top: 32px;
+            
+            }
+        .h-nav{
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: flex-start;
+            text-decoration: none;
+            background-color: white;
+            position: sticky;
+            list-style: none;
+            padding: 5px;
+           
+            top: 34px; 
+            }
+         .h-items{
+            padding:4px;
+            text-decoration: none;
+            width: 75px;
+            background-color: rgba(240, 255, 255, 0);
+           
+            }
+        .h-link{
+            font-size: 10px;
+            text-decoration: none;
+            color: rgb(1, 1, 0);
+            }
+        .heading{
+            color:black;
+            font-family:'Courier New', Courier, monospace;
+            font-size: xx-large;
+            position: absolute;
+            right: 2px;
+            background-color: white;
+            width: 100%;
+            bottom: 33px;
+        }
+        
+        .m1
+        {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+            position:relative;
+            top: 30px;
+            padding: 15px;
+            
+        }
+        .mp:hover{
+            box-shadow: 2px 2px 4px 5px rgba(0, 0, 0, 0.551);
+        }
+        .mp{
+            width: 100%;
+            border-radius: 10px;
+            margin:10px;
+            padding: 4px;
+           
+        }
+        p{
+            font-size: 13px;
+            text-align: justify;
+        }
+        img{
+            border-radius: 20px;
+           
+            
+            
+        }
+        del{
+            font-style: italic
+        }
+        span{
+            font-weight: bolder;
+            background-color: rgba(255, 255, 0, 0.718);
+        }
+        .s1{
+            background-color: yellow;
+            position: absolute;
+            left: 1%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 9px;
+            border-bottom-left-radius: 10px;
+
+        }
+        .s2{
+            background-color: yellow;
+            position: absolute;
+            left:1%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .s3{
+            background-color: yellow;
+            position: absolute;
+            left:1%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .s4{
+            background-color: yellow;
+            position: absolute;
+            left:1%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .b1{
+            padding: 3px;
+            position: absolute;
+            top: 180px;
+            left:35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+        .b2{
+            padding: 3px;
+            position: absolute;
+            top: 455px;
+            left: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+        .b3{
+            padding: 3px;
+            position: absolute;
+            top: 750px;
+            right: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+        .b4{
+            padding: 3px;
+            position: absolute;
+            top: 1085px;
+            right: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+        .b5{
+            padding: 3px;
+            position: absolute;
+            bottom: 1060px;
+            left:35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        }
+        .b6{
+            padding: 3px;
+            position: absolute;
+            bottom: 782px;
+            left: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        }
+        .b7{
+            padding: 3px;
+            position: absolute;
+            bottom: 450px;
+            right: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+        .b8{
+            padding: 3px;
+            position: absolute;
+            bottom: 100px;
+            right: 35%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 25%;
+            background-color: orange;
+        
+        }
+
+        }
+
+        @media(min-width:1024px){
+        .d1{
+            width: 100%;
+            height: 100vh;
+           /* background-image: linear-gradient(rgb(248, 244, 244),rgb(255, 250, 250),rgb(244, 233, 233));*/
+            background-image: url(Assest/Collect/w2.jpg);
+            background-size:cover;
+            background-position: center;
+            flex-direction:row;
+            display: flex;
+            
+                        
+
+        }
+               
+        .v-nav{
+           
+            text-decoration: none;
+            padding: 5px;
+            width: 100%;
+
+            position: static;
+            top:0;
+            
+            
+
+        }
+        .h-nav{
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            text-decoration: none;
+            background-color: white;
+            background-size: auto;
+           
+            width:100%;
+            list-style: none;
+            padding: 10px;
+            position: relative;
+            top: 5px;
+            
+            
+            
+        }
+        .h-items{
+            padding: 10px;
+            text-decoration: none;
+            width: 150px;
+            text-align:center;
+           
+       
+            
+        }
+
+        .h-items:hover{
+            font-weight: bolder;
+            font-size: 15px;
+            background-color: rgba(235, 221, 14, 0.921);
+        }    
+            
+        
+        .h-link{
+            font-size: 15px;
+            text-decoration: none;
+            color: rgb(1, 1, 0);
+            
+                        
+        }
+       
+        .m1
+        {
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            padding: 8px;
+            position: absolute;
+            top: 80px;
+            justify-content: space-around;
+            
+        }
+        .mp:hover{
+            box-shadow: 2px 2px 4px 5px rgba(0, 0, 0, 0.551);
+        }
+        .mp{
+            width: 20%;
+            border-radius: 10px;
+            margin:1px;
+            padding: 2px;
+            
+        }
+        p{
+            text-align: justify;
+        }
+        img{
+            border-radius: 20px;
+            
+        }
+        del{
+            font-style: italic
+        }
+        span{
+            font-weight: bolder;
+            background-color: rgba(255, 255, 0, 0.718);
+        }
+        .s1{
+            background-color: yellow;
+            position: absolute;
+            left: 1%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 9px;
+            border-bottom-left-radius: 10px;
+
+        }
+        .s2{
+            background-color: yellow;
+            position: absolute;
+            left:75%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .s3{
+            background-color: yellow;
+            position: absolute;
+            left: 50%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .s4{
+            background-color: yellow;
+            position: absolute;
+            left: 26%;
+            padding: 5px;
+            border: 5px;
+            border-top-right-radius: 10px;
+            border-bottom-left-radius: 7px;
+        }
+        .b1{
+            padding: 3px;
+            position: absolute;
+            top: 160px;
+            left:9%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+        .b2{
+            padding: 3px;
+            position: absolute;
+            top: 160px;
+            left: 34%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+        .b3{
+            padding: 3px;
+            position: absolute;
+            top: 148px;
+            right: 34%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+        .b4{
+            padding: 3px;
+            position: absolute;
+            top: 146px;
+            right: 9%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+        .b5{
+            padding: 3px;
+            position: absolute;
+            bottom: 120px;
+            left:9%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        }
+        .b6{
+            padding: 3px;
+            position: absolute;
+           bottom: 120px;
+            left: 34%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        }
+        .b7{
+            padding: 3px;
+            position: absolute;
+            bottom: 133px;
+            right: 34%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+        .b8{
+            padding: 3px;
+            position: absolute;
+            bottom: 130px;
+            right: 9%;
+            border-radius: 10px;
+            color: white;
+            border-color: orange;
+            width: 7%;
+            background-color: orange;
+        
+        }
+         .heading{
+            color:black;
+            font-family:'Courier New', Courier, monospace;
+            font-size: xx-large;
+            position: absolute;
+            background-color: transparent;
+            left:5px;
+            top: 4px;
+        }            
+
+
+        }    
+    </style>
+     
+    <div class="d1">
+        
+
+       <nav class="v-nav">
+        
+
+        <ul class="h-nav">
+              <h2 class="heading"><i class="fa-solid fa-pizza-slice" style="color: rgb(19, 18, 14);"></i> MiPizzaa!</h2>
+
+                <li class="h-items">
+                <a href="New Asssignment.html" class="h-link">HOME</a>
+                 <li class="h-items">
+                <a href="ABOUT US.html" class="h-link">ABOUT US</a>
+                 <li class="h-items">
+                <a href="#" class="h-link">MENU</a>
+                 <li class="h-items">
+                <a href="GALLARY.html" class="h-link">GALLARY</a>
+                 <li class="h-items">
+                <a href="CONTACT US.html" class="h-link">CONTACT US</a>
+            </li>
+        </ul>
+       </nav>
+    </div>
+    
+    <div class="m1">
+        <div class="mp"> 
+            <img src="Assest/Collect/mp1.avif" alt="Pizza">
+            <span class="s1"> Regular</span>
+            <button class="b1"> Order Now</button>
+                <h2> Margherita Pizza </h2>
+                <del>200/-</del> <span>160/-</span> 
+                <p>
+                    A classic cheesy Margherita.Fat-14.3 per 100 g, 
+                    Protein-12.6 per 100 g, Carbohydrate-39.2 per 100 g, Sugar-0 per 100 g.
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img src="Assest/Collect/mp2.avif" alt="Pizza">
+                 <span class="s2"> Regular</span>
+                 <button class="b2"> Order Now</button>
+                <h2> Lovers Bite Pizza </h2>
+                <del>320/-</del> <span>220/-</span>
+                <p>
+                    A olives and juicy sweet corn.
+                     [Fat-9 per 100 g, Protein-12.4 per 100 g, Carbohydrate-32.2 per 100 g].
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img style="height: 55%; width:100% ;" src="Assest/Collect/mp3.avif" alt="Pizza">
+             <span class="s3"> Regular</span>
+             <button class="b3"> Order Now</button>
+                <h2> Spring Fling Pizza </h2>
+                <del>330/-</del> <span>240/-</span>
+                <p>
+                   An sweet corn and chunks of paneer.
+                    [Fat-12.1 per 100 g, Protein-10.1 per 100 g, Carbohydrate-34 per 100 g].
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img style="height: 54%; width: 100%;" src="Assest/Collect/mp4.avif"  alt="Pizza">
+             <span class="s4"> Medium </span>
+             <button class="b4"> Order Now</button>
+                <h2> Paneer Tikka Pizza </h2>
+                <del>350/-</del> <span>290/-</span>
+                <p>
+                   An Onion, Capsicum,Red Paprika.
+                    [Fat-12.7 per 100 g, Protein-13.4 per 100 g, Carbohydrate-24.6 per 100 g].
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img src="Assest/Collect/mp5.avif" alt="Pizza">
+             <span class="s1"> Medium</span>
+             <button class="b5"> Order Now</button>
+                <h2> Cheese Lover Pizza </h2>
+                <del>459/-</del> <span>275/-</span>
+                <p>
+                    Cheese Dip, Onion, Paneer, Mushroom & Baby Corn 
+                    [Fat-11.3 per 100 g, Protein-8.7 per 100 g, Carbohydrate-33.4 per 100 g,]. 
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img src="Assest/Collect/mp6.avif" alt="Pizza">
+             <span class="s2"> Premium</span>
+             <button class="b6"> Order Now</button>
+                <h2> Garlic-to-pizza </h2>
+                <del>315/-</del>  <span> 319/-</span>
+                <p>
+                    Hot & Garlic Dip with onions, Capsicum, Paneer, Mushroom. 
+                    [Fat-12 per 100 g, Protein-14.8 per 100 g, Carbohydrate-24.9 per 100 g].
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img style="height: 55%; width: 100%;" src="Assest/Collect/mp7.avif" alt="Pizza">
+             <span class="s3"> Premium</span>
+             <button class="b7"> Order Now</button>
+                <h2> Peri Peri Veg Pizza </h2>
+                <del>355/-</del> <span>335/-</span>
+                <p>
+                    Milder,Onion, Capsicum, Mushroom, Paneer, Olives With Peri Peri Dip.
+                     [Fat-6.1 per 100 g, Protein-13.9 per g, Carbohydrate-33.8 per g].
+                </p>
+
+        </div>
+        <div class="mp"> 
+            <img style="height: 55%; width: 100%;" src="Assest/Collect/mp8.avif" alt="Pizza">
+             <span class="s4"> Premium </span>
+             <button class="b8"> Order Now</button>
+                <h2>Cheezy-7 Pizza </h2>
+                <del>395/-</del> <span>375/-</span>
+                <p>
+                    An Cream White, 
+                    Orange Cheese, Colby, Orange Cheddar. [Fat-12.4 per 100 g, Protein-10.3 per 100 g].
+                </p>
+
+        </div>
+    </div>
+        
+    </div>    
+</body>
+</html> 
+    
